@@ -1,6 +1,6 @@
 # ghcid-error-file.nvim
 
-[![CI][status-png]][status]
+[![Nix build][status-png]][status]
 
 `ghcid-error-file.nvim` is a `neovim` plugin for Haskell developers who use 
 [ghcid] or [ghciwatch] for their feedback compilation loop. It is able to parse 
@@ -126,6 +126,6 @@ See the following example below:
 [ghcid-plugin]: https://github.com/ndmitchell/ghcid/tree/master/plugins/nvim
 [ghcid]: https://github.com/ndmitchell/ghcid
 [ghciwatch]: https://github.com/MercuryTechnologies/ghciwatch
-[status-png]: https://github.com/jecaro/ghcid-error-file.nvim/workflows/CI/badge.svg
-[status]: https://github.com/jecaro/ghcid-error-file.nvim/actions
+[status-png]: https://github.com/jecaro/ghcid-error-file.nvim/actions/workflows/nix-build.yml/badge.svg
+[status]: https://github.com/jecaro/ghcid-error-file.nvim/actions/workflows/nix-build.yml
 
